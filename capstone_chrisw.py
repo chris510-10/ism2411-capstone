@@ -9,7 +9,7 @@
 # 2. Which industries make the bank money, and which lose it?
 # 3. Do riskier borrowers pay enough extra interest to cover the losses?
 
-# AI Disclosure: [Describe any AI assistance used.]
+# AI Disclosure: AI was used to fix the small errors in my code and to make sure my data was properly cleaned.
 
 
 import pandas as pd
