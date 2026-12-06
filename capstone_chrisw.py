@@ -1,5 +1,3 @@
-
-
 # ISM2411 Capstone — Finance Dataset Analysis
 # Author: Christopher Wathington
 # Date: December 6, 2026
